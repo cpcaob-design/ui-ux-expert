@@ -1,0 +1,6 @@
+{
+  "name": "ui-ux-expert",
+  "description": "A usability, UI and UX expert skill for Claude",
+  "owner": { "name": "cpcaob-design" },
+  "plugins": [{ "name": "ui-ux-expert", "source": "./" }]
+}

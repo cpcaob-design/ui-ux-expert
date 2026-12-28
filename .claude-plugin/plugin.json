@@ -1,0 +1,8 @@
+{
+  "name": "ui-ux-expert",
+  "version": "1.0.0",
+  "description": "A usability, UI and UX expert: audits apps and websites, re-checks them after fixes, and sets design standards before building",
+  "author": { "name": "cpcaob-design" },
+  "license": "CC-BY-ND-4.0",
+  "repository": "https://github.com/cpcaob-design/ui-ux-expert"
+}
